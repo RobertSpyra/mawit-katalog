@@ -1,9 +1,9 @@
 {
-  "wersja": "2026.11.27.121138",
-  "opis": "Zapytanie o wycene: linia Zrodlo wejscia w mailu do biura i w panelu (reklama Google)",
-  "sha256": "d9b1deb29624294452b0d8005fb4155cb2675fd3399f93646c525c04a351cc32",
-  "rozmiar": 427200964,
-  "wydano": "2026-11-27T12:39:56+01:00",
+  "wersja": "2026.12.02.131340",
+  "opis": "SEO: tytul strony glownej ze Slaskiem, 5 slabych wpisow sklejonych (301)",
+  "sha256": "24a830e9fec6610df4dc883962ee2d7fea373e5d47dc63b6e6501d8a1b81c09d",
+  "rozmiar": 427201498,
+  "wydano": "2026-12-03T11:16:50+01:00",
   "wymaga_php": "7.4",
   "testowane_wp": "7.1.3"
 }
